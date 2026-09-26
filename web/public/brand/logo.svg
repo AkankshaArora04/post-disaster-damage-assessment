@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 64" fill="none" role="img" aria-label="PDDA mark">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5EEAD4"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="8" width="48" height="48" rx="10" stroke="url(#g)" stroke-width="1.5" fill="#0B1C2D"/>
+  <path d="M10 40 L18 28 L24 34 L32 18 L40 40 Z" fill="url(#g)" opacity="0.9"/>
+  <circle cx="34" cy="22" r="3" fill="#F8FAFC"/>
+  <path d="M14 44 H36" stroke="#94A3B8" stroke-width="1.2" stroke-linecap="round"/>
+  <text x="62" y="30" fill="#F8FAFC" font-family="Outfit, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="0.08em">PDDA</text>
+  <text x="62" y="48" fill="#94A3B8" font-family="DM Sans, Arial, sans-serif" font-size="10" letter-spacing="0.14em">DAMAGE ASSESSMENT</text>
+</svg>
